@@ -32,3 +32,7 @@ The console harness prints each result and exits nonzero on any failure. For gam
 ## Verification
 
 The [verified workflow run](https://github.com/KamilChmi/wizzard-gameplay-systems/actions/runs/50603648526) passed locked restore, a release build with warnings treated as errors, and **11/11 checks on each of Ubuntu and Windows**. The suite tests loadout rules directly. Godot and FORSAKEN's runtime are outside its scope. The [tested source snapshot](https://github.com/KamilChmi/wizzard-gameplay-systems/tree/6941a057fe46d1a8462c569788f3ca3f86f6efa9) remains available separately from documentation changes.
+
+### Join the conversation
+
+Discuss gameplay, inventory and equipment systems and follow my project updates in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).
